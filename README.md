@@ -1,1 +1,1 @@
-# Blurry-Image-Loding
+# Blur Image Loding
